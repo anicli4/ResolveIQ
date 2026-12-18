@@ -22,7 +22,6 @@ It remembers what happened, what actions were attempted, which solutions worked,
 - **Outcome Tracking:** Records verified resolutions and unsuccessful attempts.
 - **Continuous Learning:** Makes newly confirmed experiences available to future investigations.
 - **Memory Insights:** Identifies recurring problems and resolution patterns.
-- **Memory ON vs OFF:** Demonstrates how persistent memory changes agent responses.
 
 ## Technology Stack
 

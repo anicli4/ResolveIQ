@@ -78,8 +78,6 @@ Development:
 
 Production:
 
-    npm run build
-    npm start
     tsx server.ts
 
 Open your browser:

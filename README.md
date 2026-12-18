@@ -76,9 +76,13 @@ Development:
 
     npm run dev
 
-Production:
+Production (Windows):
 
-    tsx server.ts
+    tsx.cmd server.ts
+
+Production (Linux):
+
+    npx tsx server.ts
 
 Open your browser:
 

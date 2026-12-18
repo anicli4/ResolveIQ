@@ -56,5 +56,5 @@ It remembers what happened, what actions were attempted, which solutions worked,
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/anicli4/ResolveIQ.git
 cd ResolveIQ

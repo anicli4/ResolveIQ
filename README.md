@@ -37,10 +37,10 @@ It remembers what happened, what actions were attempted, which solutions worked,
 ## How It Works
 
 1. **Submit:** A support representative submits a customer ticket.
-2. **Analyze:** Gemini identifies the issue category, priority, and relevant details.
+2. **Analyze:** Qwen (LLM)identifies the issue category, priority, and relevant details.
 3. **Recall:** Hindsight retrieves related historical experiences.
 4. **Compare:** The agent evaluates previous successes, failures, and differences.
-5. **Recommend:** Gemini generates investigation steps and a suggested customer response.
+5. **Recommend:** Qwen (LLM) generates investigation steps and a suggested customer response.
 6. **Verify:** A human representative records the actual resolution.
 7. **Learn:** Hindsight retains the confirmed outcome for future investigations.
 
@@ -50,7 +50,6 @@ It remembers what happened, what actions were attempted, which solutions worked,
 
 - Node.js 20+
 - npm
-- Google Gemini API key
 - Hindsight Cloud account and API key
 
 ### 1. Clone the repository

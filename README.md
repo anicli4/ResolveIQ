@@ -60,7 +60,7 @@ It remembers what happened, what actions were attempted, which solutions worked,
 
 ### 2. Install Dependencies
 
-    npm install  --legacy-peer-deps
+    npm install --legacy-peer-deps
 
 ### 3. Configure Environment Variables
 

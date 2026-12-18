@@ -1,7 +1,8 @@
 # ResolveIQ 
 ### Experience-Based Customer Support Intelligence
 
-ResolveIQ is an AI-powered customer support intelligence agent that learns from previous support experiences. Using **Hindsight persistent memory** and **Google Gemini**, it recalls historical issues, analyzes successful and unsuccessful resolutions, and generates evidence-based recommendations.
+ResolveIQ is an AI-powered customer support intelligence agent that learns from previous support experiences. Using **Hindsight persistent memory** and **Qwen3.8 & 
+DeepSeek-V4.1 Flash**, it recalls historical issues, analyzes successful and unsuccessful resolutions, and generates evidence-based recommendations.
 
 ## Problem
 

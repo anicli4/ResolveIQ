@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html,
+  body,
+  input,
+  textarea,
+  select,
+  button {
+    font-family: var(--font-mono);
+  }
+
+  body {
+    background-color: #000000;
+    color: #f4f4f5;
+    font-feature-settings: "tnum" on, "lnum" on;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

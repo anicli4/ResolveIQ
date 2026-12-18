@@ -1,0 +1,6 @@
+{
+  "name": "ResolveIQ",
+  "description": "Experience-Based Customer Support Intelligence powered by Hindsight persistent memory and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

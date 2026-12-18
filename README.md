@@ -53,8 +53,92 @@ It remembers what happened, what actions were attempted, which solutions worked,
 - LLM api key from AxForge or Groq
 - Hindsight Cloud account and API key
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
-```bash
-git clone https://github.com/anicli4/ResolveIQ.git
-cd ResolveIQ
+    git clone YOUR_REPOSITORY_URL
+    cd ResolveIQ
+
+### 2. Install Dependencies
+
+    npm install
+
+### 3. Configure Environment Variables
+
+Create a `.env` file using `.env.example` in the project root:
+
+    HINDSIGHT_API_KEY=your_hindsight_api_key
+    HINDSIGHT_BASE_URL=https://api.hindsight.ai
+    HINDSIGHT_BANK_ID=resolveiq-support
+
+### 4. Run the Application
+
+Development:
+
+    npm run dev
+
+Production:
+
+    npm run build
+    npm start
+    tsx server.ts
+
+Open your browser:
+
+    http://localhost:3000
+
+Check `package.json` for the actual available scripts.
+
+## Usage
+
+1. Open ResolveIQ.
+2. Review the AI-generated classification.
+3. Inspect relevant historical memories.
+4. Record the actual outcome after verification.
+5. Observe how the new experience becomes available to future investigations.
+
+Use the memory comparison feature to compare responses with and without historical memory.
+
+## Hindsight Integration
+
+Hindsight is the central memory layer of ResolveIQ.
+
+| Operation | Purpose |
+|---|---|
+| Retain | Store support experiences and verified outcomes |
+| Recall | Retrieve relevant historical memories |
+| Reflect | Identify recurring issues and organizational insights |
+
+Unlike a basic chatbot, ResolveIQ uses accumulated support experiences to inform future recommendations.
+
+## Dataset
+
+The prototype uses public and synthetic customer support data for testing and demonstration.
+
+Synthetic records are fictional and must not be represented as real customer interactions.
+
+## Security
+
+- API keys are stored server-side.
+- Customer records use pseudonymous identifiers.
+- Sensitive credentials and payment information should never be stored in memory.
+- Customer input is treated as untrusted data.
+
+## Project Limitations
+
+ResolveIQ is a prototype intended to demonstrate persistent memory and experience-based support intelligence. Recommendations require human review and are not guaranteed to identify the actual root cause.
+
+## Future Improvements
+
+- Integration with customer support platforms.
+- Multi-organization memory isolation.
+- Advanced resolution analytics.
+- Recurring defect detection.
+- Team collaboration and knowledge management.
+
+## Acknowledgements
+
+- [Hindsight by Vectorize](https://github.com/vectorize-io/hindsight)
+- [Hindsight Documentation](https://hindsight.vectorize.io/)
+- [Vectorize – Agent Memory](https://vectorize.io/what-is-agent-memory)
+
+---

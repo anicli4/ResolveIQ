@@ -29,7 +29,7 @@ It remembers what happened, what actions were attempted, which solutions worked,
 |---|---|
 | Frontend | React, TypeScript, Tailwind CSS |
 | Backend | Node.js |
-| AI Model | Google Gemini |
+| AI Model | Qwen3.8 |
 | Memory System | Hindsight by Vectorize |
 | Memory SDK | Hindsight TypeScript SDK |
 | Deployment | AWS EC2, Nginx, PM2 |
